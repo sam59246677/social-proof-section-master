@@ -1,0 +1,11 @@
+/* Rating component tweaks */
+.sp__rating-text {
+  font-size: 1.4rem;
+  margin: 0;
+}
+
+/* Cards hover */
+.sp-card:hover {
+  transform: translateY(-0.5rem);
+  transition: transform 0.3s ease;
+}

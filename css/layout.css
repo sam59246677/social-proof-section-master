@@ -1,0 +1,160 @@
+.sp__container {
+  max-width: 110rem;
+  margin-inline: auto;
+  padding: clamp(2rem, 4vw, 4rem);
+}
+
+.sp__intro {
+  text-align: center;
+}
+
+.sp__title {
+  font-size: clamp(3.1rem, 3.5vw, 4.8rem);
+  line-height: 1.1;
+}
+
+.sp__lead {
+  color: var(--clr-neutral-600);
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+/* Ratings layout */
+.sp__ratings {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 3rem;
+  width: 100%;
+  max-width: 35rem;
+  margin-inline: auto;
+}
+
+.sp__rating {
+  background: var(--clr-neutral-100);
+  border-radius: var(--radius);
+  padding: 1.6rem 3rem;
+  font-weight: 700;
+  color: var(--clr-primary);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+  width: 100%;
+  max-width: 35rem;
+  margin-inline: auto;
+}
+
+/* Rating stars */
+.stars {
+  color: var(--clr-primary1);
+  letter-spacing: 0.2rem;
+}
+
+/* Cards grid */
+.sp__cards {
+  margin-top: 5rem;
+}
+
+.sp-card {
+  background: var(--clr-primary);
+  color: var(--clr-white);
+  padding: var(--space-md);
+  border-radius: var(--radius);
+  max-width: 35rem;
+  margin-inline: auto;
+}
+
+.sp-card__meta {
+  display: flex;
+  gap: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.sp-card__avatar {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+}
+
+.sp-card__name {
+  font-weight: 700;
+  margin: 0;
+}
+
+.sp-card__role {
+  color: var(--clr-accent);
+  font-size: 1.5rem;
+  font-weight: 650;
+  margin: 0;
+}
+
+.sp-card__quote {
+  font-size: 1.8rem;
+  line-height: 1.4;
+  margin: 0;
+}
+/* Card staggering */
+.sp-card--two {
+  transform: translateY(2rem);
+}
+
+.sp-card--three {
+  transform: translateY(4rem);
+}
+
+/* Desktop layout */
+@media (min-width: 700px) {
+  .sp__container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 0px;    /* فاصله عمودی بین ردیف‌ها */
+    column-gap: 0;
+    align-items: flex-end;
+  }
+
+  .sp__intro {
+    grid-column: 1;
+    text-align: start;
+    padding-left: 0;
+    max-width: 32rem; 
+  }
+
+  .sp__title {
+    font-size: 4rem;
+  }
+
+  .sp__lead {
+    text-align: start;
+    
+  }
+
+  .sp__ratings {
+    grid-column: 2;
+    align-items: end;
+    margin-inline: 0;
+  }
+  .sp__rating{
+    max-width: 40rem;
+    width: 55rem;
+  }
+    .sp__rating:nth-child(2) {
+    transform: translateX(6rem);
+  }
+
+  .sp__rating:nth-child(3) {
+    transform: translateX(11rem);
+  }
+
+  .sp__cards {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    padding: 0px;
+    align-items: start;
+   }
+  .sp-card__quote{
+   font-size: 1.5rem;
+  }
+}

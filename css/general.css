@@ -1,0 +1,22 @@
+/* Mobile background */
+@media (max-width: 700px) {
+  body {
+    background: var(--clr-neutral-100)
+      url("./images/bg-pattern-top-mobile.svg") top left no-repeat,
+      url("./images/bg-pattern-bottom-mobile.svg") bottom right no-repeat;
+  }
+  .sp__title {
+    padding: 8rem;
+    padding-bottom: 0;
+    padding-top: 0;
+  }
+  .sp__lead{
+    padding: 0  4.78rem;
+    font-size: 1.7rem;
+  }
+  .sp__rating {
+    flex-direction: column;
+    gap: 0.8rem;
+    width: 35rem;
+  }
+}
